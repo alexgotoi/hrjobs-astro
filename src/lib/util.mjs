@@ -63,7 +63,7 @@ export const FEATURED_PLACEHOLDERS = [
   {
     placeholder: true,
     featured: true,
-    title: "Get seen by 16,000+ HR professionals",
+    title: "Get seen by 17,000+ HR professionals",
     company: "Your company",
     hrCategory: "Recruiter",
     employmentType: "FULL_TIME",

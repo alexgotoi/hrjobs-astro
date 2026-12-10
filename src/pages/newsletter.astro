@@ -16,7 +16,7 @@ const site = Astro.site?.toString().replace(/\/$/, "") || "";
 const PASSIONFROOT_URL = "https://www.passionfroot.me/HRJobsRemote";
 // Audience numbers shown to readers and sponsors. Update any time.
 const STATS = [
-  { num: "16,000+", label: "subscribers" },
+  { num: "17,000+", label: "subscribers" },
   { num: "~50%",    label: "average open rate" },
   { num: "Weekly",  label: "one email, ~30 jobs" },
   { num: "2019",    label: "sending since" },
@@ -49,12 +49,12 @@ const schema = {
   "@type": "WebPage",
   name: "HRJobsRemote newsletter — weekly remote HR jobs",
   url: `${site}/newsletter`,
-  description: "A free weekly email with around 30 hand-picked, fully remote HR jobs, read by 16,000+ HR professionals.",
+  description: "A free weekly email with around 30 hand-picked, fully remote HR jobs, read by 17,000+ HR professionals.",
 };
 ---
 <Base
   title="Remote HR Jobs Newsletter — 30 Hand-Picked Jobs Weekly | HRJobsRemote"
-  description="A free weekly email with around 30 hand-picked, fully remote HR jobs: recruiting, HRBP, people ops, HR tech, comp & benefits and L&D. Join 16,000+ HR professionals."
+  description="A free weekly email with around 30 hand-picked, fully remote HR jobs: recruiting, HRBP, people ops, HR tech, comp & benefits and L&D. Join 17,000+ HR professionals."
   canonical={`${site}/newsletter`}
   schemas={[schema, faqSchema(faq)]}
   wide={true}
@@ -115,7 +115,7 @@ const schema = {
     <section class="sponsor" aria-labelledby="sponsor">
       <span class="eyebrow">For brands</span>
       <h2 id="sponsor">Sponsor the newsletter</h2>
-      <p>Put your product in front of 16,000+ HR professionals: recruiters, HR business partners, people-ops, HRIS, comp &amp; benefits and L&amp;D people.</p>
+      <p>Put your product in front of 17,000+ HR professionals: recruiters, HR business partners, people-ops, HRIS, comp &amp; benefits and L&amp;D people.</p>
       <ul class="sp-list">
         <li>One sponsor per issue, placed at the top, above the jobs.</li>
         <li>A good fit for HR software, payroll and global-hiring platforms, HR courses and certifications, and career tools.</li>
@@ -132,7 +132,7 @@ const schema = {
     <section class="final" aria-label="Subscribe">
       <div>
         <h2>Get next week's jobs</h2>
-        <p>Free. Join 16,000+ HR professionals.</p>
+        <p>Free. Join 17,000+ HR professionals.</p>
       </div>
       <div class="nl-cta final-cta">
         <form class="nl-form" action="/api/subscribe" method="post">
