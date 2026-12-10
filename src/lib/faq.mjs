@@ -74,7 +74,7 @@ export function categoryFaq(cat) {
     },
     {
       q: `Can I get new remote ${cat} jobs by email?`,
-      a: `Yes. Subscribe to the HRJobsRemote newsletter and new remote HR roles are sent to more than 16,000 HR professionals every week.`,
+      a: `Yes. Subscribe to the HRJobsRemote newsletter and new remote HR roles are sent to more than 17,000 HR professionals every week.`,
     },
   ];
 }
@@ -107,7 +107,7 @@ export function homeFaq() {
     },
     {
       q: "How do I get remote HR jobs by email?",
-      a: "Subscribe to the newsletter. New remote HR roles are sent to more than 16,000 HR professionals every week.",
+      a: "Subscribe to the newsletter. New remote HR roles are sent to more than 17,000 HR professionals every week.",
     },
   ];
 }
