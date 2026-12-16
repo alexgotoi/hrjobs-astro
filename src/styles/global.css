@@ -244,11 +244,12 @@ main.wrap { padding-top: 2.2rem; padding-bottom: 1rem; }
   padding: 0.12rem 0.55rem; margin-bottom: 0.4rem;
 }
 @media (max-width: 560px) {
-  /* --- Header: brand on top, the 4 menu items on ONE compact line --- */
-  .nav-row .wrap { flex-direction: column; align-items: stretch; gap: 0.5rem; padding: 0.6rem 16px; }
+  /* --- Header: brand + "Post a job" button on top, the 4 menu links on ONE compact line --- */
+  .nav-row .wrap { flex-direction: column; align-items: stretch; gap: 0.5rem; padding: 0.6rem 16px; position: relative; }
   .brand { font-size: 1.15rem; }
   .nav { flex-wrap: nowrap; gap: 0.2rem; justify-content: space-between; width: 100%; }
   .nav a { font-size: 0.6rem; letter-spacing: 0.01em; padding: 0.45rem 0.4rem; white-space: nowrap; }
+  .nav a.btn-add { position: absolute; top: 0.6rem; right: 16px; padding: 0.45rem 0.6rem; }
 
   /* --- Filters collapse behind a "Filters" button; search stays visible --- */
   .filter-toggle {
@@ -285,6 +286,8 @@ main.wrap { padding-top: 2.2rem; padding-bottom: 1rem; }
   .nl-has-hero .nl-form input { flex: 1 1 100%; min-width: 0; }
   .nl-has-hero .nl-form button { flex: 1 1 100%; }
 }
+/* Very narrow phones: let the menu links wrap rather than overflow the page. */
+@media (max-width: 350px) { .nav { flex-wrap: wrap; } }
 
 /* section head */
 .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--line); padding-bottom: 0.4rem; margin: 2.8rem 0 0.6rem; }

@@ -2,7 +2,7 @@
 // src/layouts/Base.astro
 import "../styles/global.css";
 import { organizationSchema, websiteSchema, jsonLd } from "../lib/schema.mjs";
-import { ALL_CATEGORIES, catSlug, excelLink } from "../lib/util.mjs";
+import { ALL_CATEGORIES, catSlug, excelLink, toolStackLink } from "../lib/util.mjs";
 
 const {
   title,
@@ -22,6 +22,7 @@ const ogImage = image || `${site}/og-default.png`;
 // External links used in the menu/footer. Employer CTAs now route through the on-site
 // /post-a-job landing page (not straight to a form), so there's no add-a-job form URL here.
 const EXCEL_MENU = excelLink("menu");
+const TOOL_STACK_MENU = toolStackLink("menu");
 const EXCEL_FOOTER = excelLink("footer");
 // The newsletter capture BAND posts to our own Netlify function, which adds the email to
 // the EmailOctopus list (netlify/functions/subscribe.mjs; needs EMAILOCTOPUS_API_KEY and
@@ -92,6 +93,7 @@ const NEWSLETTER_URL = "/newsletter";
             <a href="/resources">Resources</a>
             <a href={NEWSLETTER_URL}>Newsletter</a>
             <a href={EXCEL_MENU} target="_blank" rel="noopener">Excel for HR</a>
+            <a href={TOOL_STACK_MENU} target="_blank" rel="noopener">HR Tool Stack</a>
             <a class="btn-add" href="/post-a-job">Post a job</a>
           </nav>
         </div>
