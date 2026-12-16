@@ -182,3 +182,12 @@ export const excelLink = (placement) =>
     utm_campaign: "hrjobsremote_site",
     utm_content: placement,
   });
+
+/** Link to the HR Tool Stack newsletter (beehiiv), tagged with where on the site it sits. */
+export const toolStackLink = (placement) =>
+  withUtm("https://hrtoolstack.beehiiv.com/", {
+    utm_source: "hrjobsremote",
+    utm_medium: "referral",
+    utm_campaign: "hrjobsremote_site",
+    utm_content: placement,
+  });
